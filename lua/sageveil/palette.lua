@@ -1,6 +1,6 @@
 ---@type Palette
 return {
-	black = "#101310",
+	black = "#0F120F",
 	black_bright = "#262F26",
 
 	white = "#A8AFA6",
@@ -9,11 +9,11 @@ return {
 	blue = "#8A8493",
 	blue_bright = "#A39DAC",
 
-	cyan = "#7F9476",
-	cyan_bright = "#9AAB90",
+	cyan = "#7C9173",
+	cyan_bright = "#94A58A",
 
-	green = "#959C70",
-	green_bright = "#9C9F7F",
+	green = "#90976B",
+	green_bright = "#959878",
 
 	magenta = "#876f7f",
 	magenta_bright = "#947e8d",
@@ -21,12 +21,12 @@ return {
 	red = "#9A6B6B",
 	red_bright = "#B08585",
 
-	yellow = "#A69966",
-	yellow_bright = "#C6B67E",
+	yellow = "#A09360",
+	yellow_bright = "#BCAE76",
 
-	surface = "#1C211E",
-	overlay = "#212723",
-	highlight = "#241d21",
+	surface = "#181D1A",
+	overlay = "#1D231F",
+	highlight = "#262E27",
 
 	border = "#4E504C",
 
@@ -34,5 +34,5 @@ return {
 	dim = "#6F7B6F",
 
 	cursor = "#A8AFA6",
-	cursor_text = "#101310",
+	cursor_text = "#0F120F",
 }
