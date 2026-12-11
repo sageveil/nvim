@@ -5,10 +5,6 @@
 
 <p align="center">A minimalist low-contrast, green-tinted colorscheme 🌱</p>
 
-<p align="center">
-    <img src="https://raw.githubusercontent.com/sageveil/sageveil/refs/heads/main/assets/nvim-preview.png" width="90%" />
-</p>
-
 # @sageveil/nvim
 
 ## Overview
@@ -47,7 +43,7 @@ return {
           bold = true, -- default
         },
         overrides = {
-          Comment = { fg = "blue" }, -- example override for Comment highlight group
+          Comment = { fg = "muted" }, -- example override for Comment highlight group
         },
       }
       vim.cmd.colorscheme "sageveil"

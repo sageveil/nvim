@@ -1,25 +1,25 @@
 ---@type Palette
 return {
 	black = "#0F120F",
-	black_bright = "#262F26",
+	black_bright = "#6F7B6F",
 
 	white = "#A8AFA6",
-	white_bright = "#c3cdc0",
+	white_bright = "#C3CDC0",
 
-	blue = "#8A8493",
-	blue_bright = "#A39DAC",
+	blue = "#929087",
+	blue_bright = "#ADAAA0",
 
-	cyan = "#7C9173",
-	cyan_bright = "#94A58A",
+	cyan = "#9D8B73",
+	cyan_bright = "#B8A388",
 
-	green = "#90976B",
-	green_bright = "#959878",
+	green = "#7F8660",
+	green_bright = "#838A6B",
 
-	magenta = "#876f7f",
-	magenta_bright = "#947e8d",
+	magenta = "#927D8F",
+	magenta_bright = "#998498",
 
-	red = "#9A6B6B",
-	red_bright = "#B08585",
+	red = "#A07868",
+	red_bright = "#B88E7B",
 
 	yellow = "#A09360",
 	yellow_bright = "#BCAE76",
